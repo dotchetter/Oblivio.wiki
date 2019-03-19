@@ -1,5 +1,3 @@
-Welcome to the Oblivio wiki!
-
 Oblivio will output a file in .xlsx format with 4 sheets. These sheets are sorted in to device statuses.
 These are:
 
